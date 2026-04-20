@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ヒーロー用 街並みイラスト
+  コンセプト: 朝の柔らかな光に照らされる堺の街並み
+  配色: 黄緑系（ブランドカラー） + オレンジの朝日 + 淡い空
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <!-- 空のグラデーション（朝焼け） -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF4E3"/>
+      <stop offset="40%" stop-color="#FFE8CC"/>
+      <stop offset="75%" stop-color="#EDFBD1"/>
+      <stop offset="100%" stop-color="#B8E582"/>
+    </linearGradient>
+    <!-- 奥の山並み -->
+    <linearGradient id="farMountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B8E582" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#8ED04A" stop-opacity="0.3"/>
+    </linearGradient>
+    <!-- 朝日の輝き -->
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FF9A44" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#FFD4A8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FFF4E3" stop-opacity="0"/>
+    </radialGradient>
+    <!-- 家の壁 -->
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0EADC"/>
+    </linearGradient>
+    <!-- 手前の緑地 -->
+    <linearGradient id="foreGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ED04A"/>
+      <stop offset="100%" stop-color="#5CA824"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 空（全面） -->
+  <rect width="1920" height="1080" fill="url(#skyGrad)"/>
+
+  <!-- 朝日の輝き -->
+  <circle cx="1450" cy="380" r="500" fill="url(#sunGlow)"/>
+  <circle cx="1450" cy="380" r="90" fill="#FFD4A8" opacity="0.7"/>
+  <circle cx="1450" cy="380" r="55" fill="#FF9A44" opacity="0.85"/>
+
+  <!-- 奥の山並み -->
+  <path d="M0,620 L140,560 L290,590 L450,530 L620,580 L800,540 L970,570 L1140,520 L1320,560 L1500,530 L1680,560 L1920,540 L1920,720 L0,720 Z"
+        fill="url(#farMountain)"/>
+
+  <!-- 中景の街並み（ビル群、淡い影） -->
+  <g opacity="0.45">
+    <rect x="80"  y="580" width="90"  height="140" fill="#B8E582"/>
+    <rect x="200" y="560" width="80"  height="160" fill="#B8E582"/>
+    <rect x="310" y="600" width="100" height="120" fill="#B8E582"/>
+    <rect x="450" y="570" width="70"  height="150" fill="#B8E582"/>
+    <rect x="550" y="590" width="110" height="130" fill="#B8E582"/>
+    <rect x="700" y="550" width="80"  height="170" fill="#B8E582"/>
+    <rect x="820" y="580" width="90"  height="140" fill="#B8E582"/>
+    <rect x="950" y="600" width="120" height="120" fill="#B8E582"/>
+    <rect x="1110" y="570" width="80"  height="150" fill="#B8E582"/>
+    <rect x="1220" y="600" width="100" height="120" fill="#B8E582"/>
+    <rect x="1360" y="580" width="90"  height="140" fill="#B8E582"/>
+    <rect x="1480" y="600" width="110" height="120" fill="#B8E582"/>
+    <rect x="1620" y="570" width="80"  height="150" fill="#B8E582"/>
+    <rect x="1740" y="590" width="130" height="130" fill="#B8E582"/>
+  </g>
+
+  <!-- 手前の住宅街（個別の家） -->
+  <!-- 家1 -->
+  <g transform="translate(100,680)">
+    <polygon points="0,60 60,0 120,60" fill="#E67E5A"/>
+    <rect x="10" y="60" width="100" height="90" fill="url(#wallGrad)"/>
+    <rect x="45" y="95" width="30" height="55" fill="#5CA824"/>
+    <rect x="20" y="75" width="18" height="18" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+    <rect x="82" y="75" width="18" height="18" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+  </g>
+
+  <!-- 家2（大きめ、2階建て） -->
+  <g transform="translate(250,650)">
+    <polygon points="0,70 70,0 140,70" fill="#E67E5A"/>
+    <rect x="10" y="70" width="120" height="110" fill="url(#wallGrad)"/>
+    <rect x="55" y="120" width="30" height="60" fill="#FF9A44"/>
+    <rect x="20" y="85" width="20" height="20" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+    <rect x="100" y="85" width="20" height="20" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+    <rect x="20" y="130" width="20" height="20" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+    <rect x="100" y="130" width="20" height="20" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+  </g>
+
+  <!-- 家3（マンション風） -->
+  <g transform="translate(430,620)">
+    <rect x="0" y="0" width="140" height="210" fill="url(#wallGrad)"/>
+    <rect x="0" y="0" width="140" height="12" fill="#5CA824"/>
+    <g fill="#B8E582" opacity="0.7">
+      <rect x="15" y="30" width="25" height="35"/>
+      <rect x="55" y="30" width="25" height="35"/>
+      <rect x="95" y="30" width="25" height="35"/>
+      <rect x="15" y="85" width="25" height="35"/>
+      <rect x="55" y="85" width="25" height="35"/>
+      <rect x="95" y="85" width="25" height="35"/>
+      <rect x="15" y="140" width="25" height="35"/>
+      <rect x="55" y="140" width="25" height="35"/>
+      <rect x="95" y="140" width="25" height="35"/>
+    </g>
+    <rect x="55" y="175" width="30" height="35" fill="#5CA824"/>
+  </g>
+
+  <!-- 家4 -->
+  <g transform="translate(630,680)">
+    <polygon points="0,60 65,0 130,60" fill="#8ED04A"/>
+    <rect x="10" y="60" width="110" height="90" fill="url(#wallGrad)"/>
+    <rect x="50" y="95" width="30" height="55" fill="#E67E5A"/>
+    <rect x="20" y="75" width="20" height="20" fill="#FFE8CC" stroke="#8ED04A" stroke-width="1.5"/>
+    <rect x="90" y="75" width="20" height="20" fill="#FFE8CC" stroke="#8ED04A" stroke-width="1.5"/>
+  </g>
+
+  <!-- 家5（大きめ・2階建て） -->
+  <g transform="translate(790,630)">
+    <polygon points="0,80 80,0 160,80" fill="#E67E5A"/>
+    <rect x="10" y="80" width="140" height="120" fill="url(#wallGrad)"/>
+    <rect x="65" y="140" width="35" height="60" fill="#5CA824"/>
+    <rect x="20" y="95" width="22" height="22" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+    <rect x="118" y="95" width="22" height="22" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+    <rect x="20" y="145" width="22" height="22" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+    <rect x="118" y="145" width="22" height="22" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+  </g>
+
+  <!-- 家6 -->
+  <g transform="translate(1000,680)">
+    <polygon points="0,60 65,0 130,60" fill="#FF9A44"/>
+    <rect x="10" y="60" width="110" height="90" fill="url(#wallGrad)"/>
+    <rect x="48" y="95" width="30" height="55" fill="#8ED04A"/>
+    <rect x="20" y="75" width="18" height="18" fill="#FFE8CC" stroke="#FF9A44" stroke-width="1.5"/>
+    <rect x="92" y="75" width="18" height="18" fill="#FFE8CC" stroke="#FF9A44" stroke-width="1.5"/>
+  </g>
+
+  <!-- 家7（マンション、背の高い） -->
+  <g transform="translate(1170,580)">
+    <rect x="0" y="0" width="120" height="250" fill="url(#wallGrad)"/>
+    <rect x="0" y="0" width="120" height="10" fill="#FF9A44"/>
+    <g fill="#FFD4A8" opacity="0.75">
+      <rect x="12" y="28" width="22" height="30"/>
+      <rect x="48" y="28" width="22" height="30"/>
+      <rect x="84" y="28" width="22" height="30"/>
+      <rect x="12" y="78" width="22" height="30"/>
+      <rect x="48" y="78" width="22" height="30"/>
+      <rect x="84" y="78" width="22" height="30"/>
+      <rect x="12" y="128" width="22" height="30"/>
+      <rect x="48" y="128" width="22" height="30"/>
+      <rect x="84" y="128" width="22" height="30"/>
+      <rect x="12" y="178" width="22" height="30"/>
+      <rect x="48" y="178" width="22" height="30"/>
+      <rect x="84" y="178" width="22" height="30"/>
+    </g>
+    <rect x="48" y="215" width="25" height="35" fill="#5CA824"/>
+  </g>
+
+  <!-- 家8 -->
+  <g transform="translate(1330,680)">
+    <polygon points="0,60 60,0 120,60" fill="#E67E5A"/>
+    <rect x="10" y="60" width="100" height="90" fill="url(#wallGrad)"/>
+    <rect x="45" y="95" width="30" height="55" fill="#5CA824"/>
+    <rect x="20" y="75" width="18" height="18" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+    <rect x="82" y="75" width="18" height="18" fill="#FFE8CC" stroke="#E67E5A" stroke-width="1.5"/>
+  </g>
+
+  <!-- 家9（大きめ） -->
+  <g transform="translate(1470,640)">
+    <polygon points="0,70 75,0 150,70" fill="#8ED04A"/>
+    <rect x="10" y="70" width="130" height="120" fill="url(#wallGrad)"/>
+    <rect x="60" y="130" width="30" height="60" fill="#FF9A44"/>
+    <rect x="20" y="85" width="20" height="20" fill="#FFE8CC" stroke="#8ED04A" stroke-width="1.5"/>
+    <rect x="110" y="85" width="20" height="20" fill="#FFE8CC" stroke="#8ED04A" stroke-width="1.5"/>
+    <rect x="20" y="135" width="20" height="20" fill="#FFE8CC" stroke="#8ED04A" stroke-width="1.5"/>
+    <rect x="110" y="135" width="20" height="20" fill="#FFE8CC" stroke="#8ED04A" stroke-width="1.5"/>
+  </g>
+
+  <!-- 家10 -->
+  <g transform="translate(1680,680)">
+    <polygon points="0,60 60,0 120,60" fill="#FF9A44"/>
+    <rect x="10" y="60" width="100" height="90" fill="url(#wallGrad)"/>
+    <rect x="45" y="95" width="30" height="55" fill="#5CA824"/>
+    <rect x="20" y="75" width="18" height="18" fill="#FFE8CC" stroke="#FF9A44" stroke-width="1.5"/>
+    <rect x="82" y="75" width="18" height="18" fill="#FFE8CC" stroke="#FF9A44" stroke-width="1.5"/>
+  </g>
+
+  <!-- 家11（端） -->
+  <g transform="translate(1820,700)">
+    <polygon points="0,50 50,0 100,50" fill="#E67E5A"/>
+    <rect x="10" y="50" width="80" height="80" fill="url(#wallGrad)"/>
+    <rect x="35" y="80" width="25" height="50" fill="#8ED04A"/>
+  </g>
+
+  <!-- 手前の緑地（道・芝生） -->
+  <path d="M0,830 C320,810 640,860 960,830 C1280,800 1600,860 1920,820 L1920,1080 L0,1080 Z" fill="url(#foreGround)"/>
+
+  <!-- 手前の装飾（木々） -->
+  <g>
+    <!-- 木1 -->
+    <rect x="50" y="850" width="10" height="50" fill="#5CA824"/>
+    <circle cx="55" cy="850" r="30" fill="#4EC66E"/>
+    <circle cx="40" cy="860" r="22" fill="#8ED04A"/>
+    <circle cx="70" cy="860" r="22" fill="#8ED04A"/>
+
+    <!-- 木2 -->
+    <rect x="380" y="860" width="12" height="55" fill="#5CA824"/>
+    <circle cx="386" cy="855" r="34" fill="#4EC66E"/>
+    <circle cx="368" cy="868" r="25" fill="#8ED04A"/>
+    <circle cx="404" cy="868" r="25" fill="#8ED04A"/>
+
+    <!-- 木3 -->
+    <rect x="920" y="860" width="10" height="50" fill="#5CA824"/>
+    <circle cx="925" cy="855" r="28" fill="#4EC66E"/>
+    <circle cx="910" cy="865" r="20" fill="#8ED04A"/>
+    <circle cx="940" cy="865" r="20" fill="#8ED04A"/>
+
+    <!-- 木4 -->
+    <rect x="1410" y="855" width="12" height="55" fill="#5CA824"/>
+    <circle cx="1416" cy="850" r="32" fill="#4EC66E"/>
+    <circle cx="1398" cy="862" r="24" fill="#8ED04A"/>
+    <circle cx="1434" cy="862" r="24" fill="#8ED04A"/>
+
+    <!-- 木5 -->
+    <rect x="1780" y="860" width="10" height="50" fill="#5CA824"/>
+    <circle cx="1785" cy="855" r="28" fill="#4EC66E"/>
+    <circle cx="1770" cy="865" r="20" fill="#8ED04A"/>
+    <circle cx="1800" cy="865" r="20" fill="#8ED04A"/>
+  </g>
+
+  <!-- 薄い雲（オプション） -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <ellipse cx="200" cy="180" rx="90" ry="20"/>
+    <ellipse cx="170" cy="195" rx="70" ry="15"/>
+    <ellipse cx="850" cy="140" rx="120" ry="22"/>
+    <ellipse cx="820" cy="158" rx="90" ry="16"/>
+    <ellipse cx="1680" cy="220" rx="80" ry="18"/>
+  </g>
+
+  <!-- 鳥のシルエット（装飾） -->
+  <g fill="#5CA824" opacity="0.6">
+    <path d="M 700 280 q 10 -8 20 0 q 10 -8 20 0" fill="none" stroke="#5CA824" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 760 310 q 8 -6 16 0 q 8 -6 16 0" fill="none" stroke="#5CA824" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 1200 250 q 10 -8 20 0 q 10 -8 20 0" fill="none" stroke="#5CA824" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

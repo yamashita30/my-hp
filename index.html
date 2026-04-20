@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>株式会社縁 | あなたと街と、未来をつなぐ不動産</title>
+  <meta name="description" content="株式会社縁は、地域に根ざした不動産売買・仲介の専門会社です。人と住まいのあたたかな『ご縁』を大切に、お客様の住まい探し・売却を全力でサポートします。">
+
+  <!-- ファビコン -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+Antique:wght@700;900&family=Afacad:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- スタイルシート -->
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.png" alt="株式会社縁（ENISHI）ロゴ" class="logo__img">
+        <span class="logo__text">
+          株式会社縁
+          <span class="logo__sub">不動産売買仲介 / 不動産買取再販 / 不動産賃貸</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="about.html">会社概要</a></li>
+          <li><a href="services.html">事業内容</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+          <li><a href="contact.html" class="nav-cta">無料相談</a></li>
+        </ul>
+      </nav>
+      <a href="https://www.instagram.com/enishi0304/?hl=ja" target="_blank" rel="noopener" class="header-sns" aria-label="Instagram 公式アカウント">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+      </a>
+      <a href="contact.html" class="header-cta">無料相談</a>
+      <button class="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== ヒーロー（N-HOME風・全幅背景＋英語キャッチ） ========== -->
+  <section class="hero">
+    <!-- 背景：街並みSVGイラスト -->
+    <div class="hero__bg">
+      <img src="assets/hero/hero-main.svg" alt="" aria-hidden="true">
+    </div>
+    <!-- 可読性確保のためのダークグラデーションオーバーレイ -->
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <!-- メインコンテンツ（左寄せ） -->
+    <div class="hero__inner">
+      <div class="hero__content">
+        <p class="hero__brand">REAL ESTATE · ENISHI</p>
+        <h1 class="hero__title-en">Connecting people and homes.</h1>
+        <p class="hero__title-ja">人と住まいを、つなぐ。</p>
+        <p class="hero__lead">
+          堺市・松原市を中心に、<strong>不動産の売買仲介・買取</strong>をお届けします。
+          確かな専門知識と誠実な対応で、ご家族の新しい暮らしを全力でサポートいたします。
+        </p>
+        <div class="hero__cta">
+          <a href="contact.html" class="btn btn--primary">
+            まずは無料で相談する
+            <span>→</span>
+          </a>
+          <a href="services.html" class="btn btn--outline">
+            事業内容を見る
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- スクロール誘導インジケータ -->
+    <a href="#news" class="hero__scroll" aria-label="下へスクロール">
+      <span>SCROLL</span>
+      <span class="hero__scroll-line" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- ヒーロー直下の信頼バッジ（実績・特徴） -->
+  <ul class="hero-badges">
+    <li>
+      <span class="hero-badges__label">対応エリア</span>
+      <strong class="hero-badges__value">堺市・松原市・羽曳野市・藤井寺市</strong>
+    </li>
+    <li>
+      <span class="hero-badges__label">ご相談・査定</span>
+      <strong class="hero-badges__value">すべて無料</strong>
+    </li>
+    <li>
+      <span class="hero-badges__label">対応物件</span>
+      <strong class="hero-badges__value">戸建て／マンション／土地</strong>
+    </li>
+    <li>
+      <span class="hero-badges__label">お問い合わせ</span>
+      <strong class="hero-badges__value">電話・メール・LINE</strong>
+    </li>
+  </ul>
+
+  <!-- ========== お知らせ ==========
+       お知らせを追加する場合は <ul class="news-list"> 内の末尾に
+       <li class="news-item">...</li> ブロックをコピーして日付・タグ・本文を差し替えてください。
+       タグの種類：
+         .news-tag--notice  … 通常のお知らせ（緑）
+         .news-tag--holiday … 休業・休暇（オレンジ）
+         .news-tag--info    … 重要・ご案内（青）
+  -->
+  <section class="section news" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">NEWS</span>
+        <h2 class="section-title">当社からのお知らせ</h2>
+      </div>
+      <ul class="news-list fade-in">
+        <!-- ▼ 新しいお知らせはこの上に追加してください ▼ -->
+        <li class="news-item">
+          <time class="news-date" datetime="2026-04-01">2026.04.01</time>
+          <span class="news-tag news-tag--notice">お知らせ</span>
+          <p class="news-body">ホームページを公開しました。ご相談・査定はお気軽にお問い合わせください。</p>
+        </li>
+        <!-- 例：休業のお知らせ（お盆・年末年始など） -->
+        <!--
+        <li class="news-item">
+          <time class="news-date" datetime="2026-08-13">2026.08.13</time>
+          <span class="news-tag news-tag--holiday">休業</span>
+          <p class="news-body">夏季休業のお知らせ：8/13（木）〜 8/16（日）は休業いたします。8/17（月）より通常営業。</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-12-29">2026.12.29</time>
+          <span class="news-tag news-tag--holiday">休業</span>
+          <p class="news-body">年末年始休業のお知らせ：12/29（火）〜 1/4（月）は休業いたします。</p>
+        </li>
+        -->
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========== 事業内容ダイジェスト ========== -->
+  <section class="section service-cards">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">OUR SERVICES</span>
+        <h2 class="section-title">事業内容</h2>
+        <p class="section-lead">不動産売買仲介・不動産買取・無料相談の3つの柱で、お客様の住まいを全面的にサポート。</p>
+      </div>
+      <div class="service-cards__grid">
+        <a href="services.html" class="service-card fade-in">
+          <!-- 握手アイコン（Lucide Icons「handshake」/ MIT License, (c) Lucide Contributors） -->
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m11 17 2 2a1 1 0 1 0 3-3"/>
+              <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/>
+              <path d="m21 3 1 11h-2"/>
+              <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/>
+              <path d="M3 4h8"/>
+            </svg>
+          </div>
+          <h3>不動産売買仲介</h3>
+          <p>戸建て・マンション・土地のご売却・ご購入をワンストップでサポート。条件を丁寧に伺い、ミスマッチのない物件をご紹介します。</p>
+          <span class="service-card__more">詳しく見る</span>
+        </a>
+        <a href="services.html" class="service-card fade-in">
+          <!-- 家アイコン（Lucide Icons「home」/ MIT License, (c) Lucide Contributors） -->
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3>不動産買取</h3>
+          <p>当社が直接買い取り、スピード現金化に対応。仲介手数料 0 円・秘密厳守で、相続や住み替えもご相談ください。</p>
+          <span class="service-card__more">詳しく見る</span>
+        </a>
+        <a href="contact.html" class="service-card fade-in">
+          <!-- 吹き出しアイコン（Lucide Icons「message-square-more」/ MIT License, (c) Lucide Contributors） -->
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              <path d="M8 10h.01"/>
+              <path d="M12 10h.01"/>
+              <path d="M16 10h.01"/>
+            </svg>
+          </div>
+          <h3>無料査定・相談</h3>
+          <p>机上査定・訪問査定ともに完全無料。「相場感だけ知りたい」そんな段階のご相談も大歓迎です。</p>
+          <span class="service-card__more">詳しく見る</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 私たちの想い（VISION） ========== -->
+  <section class="section vision">
+    <div class="container">
+      <div class="vision__grid">
+        <div class="vision__text fade-in">
+          <span class="section-label">OUR VISION</span>
+          <h2 class="vision__title">
+            家は、<br>
+            暮らしの<span>物語</span>が<br>
+            始まる場所。
+          </h2>
+          <p>
+            不動産取引は、単なる「もの」の売買ではありません。新しい住まいとの出会いは、ご家族の人生にとって大きな節目です。
+          </p>
+          <p>
+            私たちは「縁」という社名のとおり、一つひとつの出会いを大切にし、
+            お客様の想い・ご事情にしっかり向き合うことを何より重視しています。
+            誠実な対応と確かな専門知識で、納得のいくご判断をサポートいたします。
+          </p>
+          <a href="about.html" class="btn btn--primary vision__cta">
+            会社概要を見る
+            <span>→</span>
+          </a>
+        </div>
+        <div class="vision__visual fade-in">
+          <img src="assets/vision/vision-main.jpg" alt="暮らしのイメージ写真">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 会社の強み3点 ========== -->
+  <section class="section strengths">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">OUR STRENGTHS</span>
+        <h2 class="section-title">縁の3つの約束</h2>
+      </div>
+      <div class="strengths__grid">
+        <div class="strength fade-in">
+          <div class="strength__num">01</div>
+          <h3>地域密着</h3>
+          <p>地域とのつながりを日々広げながら、未公開物件や新しい情報にもいち早く対応。現場に根ざした提案力で、お客様にとって最適な選択をサポートします。</p>
+        </div>
+        <div class="strength fade-in">
+          <div class="strength__num">02</div>
+          <h3>誠実な対応</h3>
+          <p>メリットもデメリットも包み隠さずお伝えします。押し売りや曖昧な説明は一切なし。納得のいく判断をサポートします。</p>
+        </div>
+        <div class="strength fade-in">
+          <div class="strength__num">03</div>
+          <h3>ご縁を大切に</h3>
+          <p>社名の通り、人と住まいの「ご縁」を大事にする会社です。契約後も末永くお付き合いできる関係を築きます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ご利用の流れ ========== -->
+  <section class="section flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">FLOW</span>
+        <h2 class="section-title">ご利用の流れ</h2>
+        <p class="section-lead">初めての方でも安心。4つのステップで丁寧にサポートします。</p>
+      </div>
+      <div class="flow__list">
+        <div class="flow__item fade-in">
+          <div class="flow__num">01</div>
+          <h4>お問い合わせ</h4>
+          <p>電話・メール・LINE からお気軽にご連絡ください。</p>
+        </div>
+        <div class="flow__item fade-in">
+          <div class="flow__num">02</div>
+          <h4>ヒアリング</h4>
+          <p>ご希望条件やご予算を丁寧にお伺いします。</p>
+        </div>
+        <div class="flow__item fade-in">
+          <div class="flow__num">03</div>
+          <h4>ご提案・内覧</h4>
+          <p>最適な物件をご紹介し、現地へご案内します。</p>
+        </div>
+        <div class="flow__item fade-in">
+          <div class="flow__num">04</div>
+          <h4>ご契約</h4>
+          <p>重要事項を丁寧にご説明し、安心してご契約へ。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-block">
+    <div class="cta-block__inner">
+      <h2>あなたの「住まい」を、<br>私たちと一緒に見つけませんか？</h2>
+      <p>ご相談・査定はすべて無料。まずはお気軽にお問い合わせください。</p>
+      <div class="cta-block__buttons">
+        <a href="contact.html" class="btn btn--white">
+          お問い合わせフォームへ →
+        </a>
+        <a href="tel:072-205-1247" class="btn btn--outline">
+          📞 電話で相談する
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== フッター（N-HOME風リッチ版：4カラム） ========== -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <!-- 列1: ロゴ + 想い + SNS -->
+      <div>
+        <a href="index.html" class="logo">
+          <img src="assets/logo.png" alt="株式会社縁（ENISHI）ロゴ" class="logo__img">
+          <span>
+            株式会社縁
+            <span class="logo__sub">不動産売買仲介 / 不動産買取再販 / 不動産賃貸</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          地域に根ざした「不動産取引」を通じて、<br>
+          人と住まいのあたたかな「縁」をお届けします。
+        </p>
+        <!-- SNSアイコン列 -->
+        <div class="footer-social" aria-label="SNS公式アカウント">
+          <a href="https://www.instagram.com/enishi0304/?hl=ja" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 列2: 会社情報・連絡先・営業時間 -->
+      <div class="footer-col footer-col--company">
+        <h6>会社情報</h6>
+        <p class="footer-info">
+          株式会社縁<br>
+          〒587-0051 大阪府堺市美原区<br>
+          北余部40-50 山口ビル2階
+        </p>
+        <div class="footer-contact">
+          <a href="tel:072-205-1247" class="footer-contact__tel">
+            <span class="footer-contact__badge">TEL</span>
+            <span class="footer-contact__num">072-205-1247</span>
+          </a>
+          <div class="footer-contact__fax">
+            <span class="footer-contact__badge">FAX</span>
+            <span class="footer-contact__num">072-202-3907</span>
+          </div>
+          <p class="footer-contact__note">メール・LINEは<a href="contact.html">お問い合わせページ</a>から</p>
+        </div>
+        <!-- 営業時間ブロック -->
+        <dl class="footer-hours">
+          <dt>BUSINESS HOURS</dt>
+          <dd>月〜金 9:00 - 18:00</dd>
+          <dt>HOLIDAY</dt>
+          <dd>土日祝（休日も電話対応可）</dd>
+        </dl>
+      </div>
+
+      <!-- 列3: サイトマップ -->
+      <div class="footer-col">
+        <h6>サイトマップ</h6>
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="about.html">会社概要</a></li>
+          <li><a href="services.html">事業内容</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+        <a href="https://maps.app.goo.gl/CJxqWgyHbyrxYgHU7" target="_blank" rel="noopener" class="footer-map-link">Google Map で開く</a>
+      </div>
+
+      <!-- 列4: 地図ミニ埋め込み -->
+      <div class="footer-col">
+        <h6>アクセス</h6>
+        <div class="footer-map">
+          <iframe
+            src="https://maps.google.com/maps?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A0%BA%E5%B8%82%E7%BE%8E%E5%8E%9F%E5%8C%BA%E5%8C%97%E4%BD%99%E9%83%A840-50&z=15&output=embed"
+            title="株式会社縁 所在地マップ"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <!-- 宅建免許番号の明記 -->
+        <p class="footer-license">
+          <strong>LICENSE</strong>
+          宅地建物取引業<br>
+          大阪府知事（1）第66353号
+        </p>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 ENISHI · 不動産売買・仲介. ALL RIGHTS RESERVED.
+    </div>
+  </footer>
+
+  <!-- ========== スクリプト ========== -->
+  <script src="js/common.js"></script>
+</body>
+</html>

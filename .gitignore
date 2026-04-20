@@ -1,0 +1,7 @@
+# Claude Code ローカル設定（個人権限のため共有しない）
+.claude/settings.local.json
+
+# OS 固有ファイル
+.DS_Store
+Thumbs.db
+desktop.ini

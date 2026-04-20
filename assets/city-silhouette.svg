@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" preserveAspectRatio="xMidYMax slice">
+  <!-- 街並みシルエット（不動産：マンション・戸建・オフィス） -->
+  <defs>
+    <!-- マンション窓パターン -->
+    <pattern id="windows" x="0" y="0" width="32" height="40" patternUnits="userSpaceOnUse">
+      <rect x="6" y="8" width="20" height="14" fill="#ffffff" opacity="0.35"/>
+    </pattern>
+    <pattern id="windowsSmall" x="0" y="0" width="24" height="32" patternUnits="userSpaceOnUse">
+      <rect x="5" y="6" width="14" height="10" fill="#ffffff" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- 遠景の淡い建物群 -->
+  <g fill="#8ed04a" opacity="0.18">
+    <rect x="0"    y="220" width="90"  height="280"/>
+    <rect x="200"  y="180" width="70"  height="320"/>
+    <rect x="1420" y="200" width="100" height="300"/>
+    <rect x="1540" y="240" width="60"  height="260"/>
+  </g>
+
+  <!-- 左側：高層マンション A -->
+  <g>
+    <rect x="80"  y="140" width="180" height="360" fill="#5ca824"/>
+    <rect x="80"  y="140" width="180" height="360" fill="url(#windows)"/>
+    <!-- 屋上 -->
+    <rect x="100" y="120" width="140" height="20" fill="#4a8a1e"/>
+    <rect x="160" y="90"  width="20"  height="30" fill="#4a8a1e"/>
+  </g>
+
+  <!-- 中左：戸建て住宅 1 -->
+  <g>
+    <polygon points="290,280 370,220 450,280" fill="#e67e5a"/>
+    <rect x="300" y="280" width="140" height="220" fill="#fff4e3"/>
+    <rect x="360" y="360" width="30"  height="140" fill="#e67e5a"/> <!-- ドア -->
+    <rect x="315" y="310" width="28"  height="28"  fill="#8ed04a" opacity="0.7"/>
+    <rect x="400" y="310" width="28"  height="28"  fill="#8ed04a" opacity="0.7"/>
+  </g>
+
+  <!-- 中央：オフィスビル -->
+  <g>
+    <rect x="480" y="80"  width="220" height="420" fill="#4a6a8f"/>
+    <rect x="480" y="80"  width="220" height="420" fill="url(#windowsSmall)"/>
+    <rect x="560" y="50"  width="60"  height="30"  fill="#3a5571"/>
+  </g>
+
+  <!-- 中右：マンション B -->
+  <g>
+    <rect x="720" y="180" width="160" height="320" fill="#8ed04a"/>
+    <rect x="720" y="180" width="160" height="320" fill="url(#windows)"/>
+    <rect x="740" y="160" width="120" height="20"  fill="#6fa735"/>
+  </g>
+
+  <!-- 戸建て住宅 2 -->
+  <g>
+    <polygon points="900,320 980,260 1060,320" fill="#c65a3a"/>
+    <rect x="910" y="320" width="140" height="180" fill="#fff4e3"/>
+    <rect x="970" y="390" width="30"  height="110" fill="#a0492f"/>
+    <rect x="925" y="345" width="26"  height="26"  fill="#8ed04a" opacity="0.7"/>
+    <rect x="1015" y="345" width="26" height="26"  fill="#8ed04a" opacity="0.7"/>
+  </g>
+
+  <!-- 右側：タワーマンション -->
+  <g>
+    <rect x="1090" y="40"  width="200" height="460" fill="#5ca824"/>
+    <rect x="1090" y="40"  width="200" height="460" fill="url(#windows)"/>
+    <rect x="1115" y="20"  width="150" height="20"  fill="#4a8a1e"/>
+    <rect x="1180" y="0"   width="20"  height="20"  fill="#4a8a1e"/>
+  </g>
+
+  <!-- 右端：中層マンション -->
+  <g>
+    <rect x="1310" y="180" width="140" height="320" fill="#7ec23a"/>
+    <rect x="1310" y="180" width="140" height="320" fill="url(#windows)"/>
+    <rect x="1325" y="160" width="110" height="20"  fill="#62992a"/>
+  </g>
+
+  <!-- 地面 -->
+  <rect x="0" y="495" width="1600" height="5" fill="#5ca824" opacity="0.3"/>
+</svg>

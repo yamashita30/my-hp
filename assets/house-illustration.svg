@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <!-- ========== 株式会社縁 ヒーローイラスト：街並み＋家 ========== -->
+  <defs>
+    <!-- 空のグラデーション -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dcf2ff"/>
+      <stop offset="100%" stop-color="#fffaf1"/>
+    </linearGradient>
+    <!-- 芝生のグラデーション -->
+    <linearGradient id="grassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8e582"/>
+      <stop offset="100%" stop-color="#8ed04a"/>
+    </linearGradient>
+    <!-- メインの家のグラデーション（壁） -->
+    <linearGradient id="wallGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fff4e3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景：丸いフレーム -->
+  <circle cx="250" cy="200" r="190" fill="url(#skyGrad)"/>
+
+  <!-- 雲 -->
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="120" cy="90" rx="28" ry="12"/>
+    <ellipse cx="140" cy="85" rx="22" ry="10"/>
+    <ellipse cx="380" cy="110" rx="30" ry="13"/>
+    <ellipse cx="400" cy="105" rx="20" ry="9"/>
+  </g>
+
+  <!-- 太陽 -->
+  <circle cx="380" cy="75" r="22" fill="#ffd966" opacity="0.85"/>
+  <circle cx="380" cy="75" r="16" fill="#ffe899"/>
+
+  <!-- 遠景の小さな家（左奥） -->
+  <g>
+    <polygon points="60,240 60,205 90,180 120,205 120,240" fill="#e67e5a" opacity="0.6"/>
+    <rect x="70" y="215" width="40" height="25" fill="#fff4e3" opacity="0.8"/>
+    <rect x="85" y="222" width="10" height="12" fill="#8ed04a"/>
+  </g>
+
+  <!-- 遠景の小さな家（右奥） -->
+  <g>
+    <polygon points="400,250 400,215 430,185 460,215 460,250" fill="#c95940" opacity="0.5"/>
+    <rect x="410" y="225" width="40" height="25" fill="#fff4e3" opacity="0.8"/>
+    <rect x="425" y="232" width="10" height="12" fill="#8ed04a"/>
+  </g>
+
+  <!-- 芝生（前景） -->
+  <path d="M 0,290 Q 250,270 500,290 L 500,400 L 0,400 Z" fill="url(#grassGrad)"/>
+
+  <!-- ========== メインの家（中央） ========== -->
+  <!-- 屋根 -->
+  <polygon points="140,240 140,175 250,105 360,175 360,240" fill="#e67e5a" stroke="#c95940" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 屋根ハイライト -->
+  <polygon points="140,175 250,105 250,115 155,180" fill="#ff9a70" opacity="0.4"/>
+  <!-- 煙突 -->
+  <rect x="305" y="135" width="18" height="35" fill="#c95940"/>
+  <rect x="303" y="130" width="22" height="10" fill="#a84731"/>
+
+  <!-- 本体の壁 -->
+  <rect x="160" y="210" width="180" height="110" fill="url(#wallGrad)" stroke="#d4c4a8" stroke-width="1.5"/>
+
+  <!-- 玄関ドア -->
+  <rect x="230" y="255" width="40" height="65" fill="#8ed04a" stroke="#5ca824" stroke-width="2"/>
+  <circle cx="262" cy="290" r="2.5" fill="#5ca824"/>
+  <!-- ドア上の縁飾り -->
+  <rect x="225" y="250" width="50" height="6" fill="#5ca824"/>
+
+  <!-- 左の窓 -->
+  <rect x="180" y="235" width="35" height="35" fill="#dcf2ff" stroke="#5ca824" stroke-width="2"/>
+  <line x1="197.5" y1="235" x2="197.5" y2="270" stroke="#5ca824" stroke-width="1.5"/>
+  <line x1="180" y1="252.5" x2="215" y2="252.5" stroke="#5ca824" stroke-width="1.5"/>
+
+  <!-- 右の窓 -->
+  <rect x="285" y="235" width="35" height="35" fill="#dcf2ff" stroke="#5ca824" stroke-width="2"/>
+  <line x1="302.5" y1="235" x2="302.5" y2="270" stroke="#5ca824" stroke-width="1.5"/>
+  <line x1="285" y1="252.5" x2="320" y2="252.5" stroke="#5ca824" stroke-width="1.5"/>
+
+  <!-- 玄関前ポーチ -->
+  <rect x="215" y="318" width="70" height="8" fill="#d4c4a8"/>
+  <rect x="210" y="323" width="80" height="4" fill="#b8a685"/>
+
+  <!-- ========== 木（左前） ========== -->
+  <g>
+    <rect x="95" y="260" width="10" height="35" fill="#8b6f47"/>
+    <circle cx="100" cy="255" r="22" fill="#5ca824"/>
+    <circle cx="90" cy="250" r="18" fill="#8ed04a"/>
+    <circle cx="110" cy="250" r="18" fill="#8ed04a"/>
+  </g>
+
+  <!-- ========== 木（右前） ========== -->
+  <g>
+    <rect x="395" y="260" width="10" height="35" fill="#8b6f47"/>
+    <circle cx="400" cy="255" r="22" fill="#5ca824"/>
+    <circle cx="390" cy="250" r="18" fill="#8ed04a"/>
+    <circle cx="410" cy="250" r="18" fill="#8ed04a"/>
+  </g>
+
+  <!-- 花（手前） -->
+  <g>
+    <circle cx="150" cy="325" r="4" fill="#ff9a44"/>
+    <circle cx="155" cy="320" r="4" fill="#ffd966"/>
+    <circle cx="350" cy="325" r="4" fill="#ff9a44"/>
+    <circle cx="345" cy="320" r="4" fill="#ffd966"/>
+    <circle cx="85" cy="330" r="3" fill="#ff9a44"/>
+    <circle cx="415" cy="330" r="3" fill="#ffd966"/>
+  </g>
+
+  <!-- ハート（家への愛情表現） -->
+  <g transform="translate(250,180)">
+    <path d="M 0,4 C 0,-2 -6,-6 -6,0 C -6,4 0,8 0,12 C 0,8 6,4 6,0 C 6,-6 0,-2 0,4 Z"
+          fill="#ff6b9d" opacity="0.85"/>
+  </g>
+</svg>

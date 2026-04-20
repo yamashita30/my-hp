@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="400" viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky-h" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b3d6ea"/>
+      <stop offset="70%" stop-color="#e1eef5"/>
+      <stop offset="100%" stop-color="#f2f6e8"/>
+    </linearGradient>
+    <linearGradient id="grass-h" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8fc96a"/>
+      <stop offset="100%" stop-color="#5e9e45"/>
+    </linearGradient>
+  </defs>
+  <!-- 空 -->
+  <rect x="0" y="0" width="320" height="280" fill="url(#sky-h)"/>
+  <!-- 雲 -->
+  <g fill="#ffffff" opacity="0.8">
+    <ellipse cx="60" cy="60" rx="30" ry="10"/>
+    <ellipse cx="250" cy="90" rx="24" ry="8"/>
+  </g>
+  <!-- 遠景の山 -->
+  <path d="M0,230 L80,180 L150,210 L220,170 L320,220 L320,280 L0,280 Z" fill="#c7d8c0" opacity="0.6"/>
+  <!-- 芝生 -->
+  <rect x="0" y="280" width="320" height="120" fill="url(#grass-h)"/>
+  <!-- 芝模様 -->
+  <g fill="#4e8a36" opacity="0.35">
+    <rect x="20" y="340" width="3" height="8"/>
+    <rect x="45" y="360" width="3" height="8"/>
+    <rect x="260" y="345" width="3" height="8"/>
+    <rect x="285" y="365" width="3" height="8"/>
+  </g>
+  <!-- 影 -->
+  <ellipse cx="165" cy="370" rx="95" ry="12" fill="#000000" opacity="0.15"/>
+  <!-- 家の外壁 -->
+  <rect x="80" y="180" width="170" height="180" fill="#f8f1e4"/>
+  <rect x="80" y="180" width="170" height="180" fill="none" stroke="#d4c7a8" stroke-width="1.5"/>
+  <!-- 2階の横ライン -->
+  <rect x="80" y="255" width="170" height="3" fill="#c4b597"/>
+  <!-- 屋根 -->
+  <polygon points="60,185 165,110 270,185" fill="#c25e3f"/>
+  <polygon points="60,185 165,110 270,185" fill="none" stroke="#9a4730" stroke-width="2"/>
+  <!-- 屋根の影 -->
+  <polygon points="60,185 165,110 165,130 80,200" fill="#000000" opacity="0.1"/>
+  <!-- 2階の窓 -->
+  <rect x="100" y="200" width="42" height="40" fill="#5c7a92"/>
+  <rect x="100" y="200" width="42" height="40" fill="none" stroke="#8a6f3e" stroke-width="2"/>
+  <line x1="121" y1="200" x2="121" y2="240" stroke="#8a6f3e" stroke-width="1.5"/>
+  <line x1="100" y1="220" x2="142" y2="220" stroke="#8a6f3e" stroke-width="1.5"/>
+
+  <rect x="190" y="200" width="42" height="40" fill="#5c7a92"/>
+  <rect x="190" y="200" width="42" height="40" fill="none" stroke="#8a6f3e" stroke-width="2"/>
+  <line x1="211" y1="200" x2="211" y2="240" stroke="#8a6f3e" stroke-width="1.5"/>
+  <line x1="190" y1="220" x2="232" y2="220" stroke="#8a6f3e" stroke-width="1.5"/>
+
+  <!-- 1階の窓 -->
+  <rect x="100" y="280" width="45" height="50" fill="#5c7a92"/>
+  <rect x="100" y="280" width="45" height="50" fill="none" stroke="#8a6f3e" stroke-width="2"/>
+  <line x1="122" y1="280" x2="122" y2="330" stroke="#8a6f3e" stroke-width="1.5"/>
+  <!-- ドア -->
+  <rect x="180" y="280" width="40" height="80" fill="#8a5a3e"/>
+  <rect x="180" y="280" width="40" height="80" fill="none" stroke="#5c3a20" stroke-width="2"/>
+  <circle cx="212" cy="322" r="2" fill="#d4af37"/>
+  <!-- 庭木 -->
+  <ellipse cx="40" cy="320" rx="22" ry="24" fill="#6fa735"/>
+  <rect x="37" y="338" width="6" height="18" fill="#6b4423"/>
+  <ellipse cx="285" cy="325" rx="18" ry="20" fill="#6fa735"/>
+  <rect x="282" y="340" width="6" height="15" fill="#6b4423"/>
+</svg>
